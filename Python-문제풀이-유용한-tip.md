@@ -3,14 +3,14 @@
 >    - https://yiyj1030.tistory.com/267
 >    - https://stackoverflow.com/questions/699866/python-int-to-binary-string
 ### 비트 표현 방법
-- "{0:b}".format(x) or bin(x)
+- `"{0:b}".format(x)` or `bin(x)`
 ```python
 >>> "{0:b}".format(37)
 '100101'
 >>> bin(13)
 '0b1101'
 ```
-- "{이진수 스트링}" or "0b{이진수 스트링}"
+- `"{이진수 스트링}"` or `"0b{이진수 스트링}"`
 ```python
 a = "10111001"
 print(int(a,2))
